@@ -1,0 +1,23 @@
+replicaCount: 1
+
+image:
+  repository: minshikim/techtrends # <-- Replace with your Docker Hub username
+  tag: latest
+  pullPolicy: Always
+
+service:
+  type: ClusterIP
+  port: 4111
+  targetPort: 3111
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 64Mi
+  limits:
+    cpu: 500m
+    memory: 128Mi
+
+probe:
+  path: /healthz
+  port: 3111

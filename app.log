@@ -1,0 +1,470 @@
+2026-07-14 11:13:22,518 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 11:13:22,518 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 11:13:37,831 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 11:13:37,832 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 11:33:10,118 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 11:33:10,120 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 11:33:32,148 INFO: Metrics request successfull
+2026-07-14 11:33:32,150 INFO: 127.0.0.1 - - [14/Jul/2026 11:33:32] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 11:33:32,426 INFO: 127.0.0.1 - - [14/Jul/2026 11:33:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 11:34:03,973 INFO: Status request successfull
+2026-07-14 11:34:03,973 DEBUG: DEBUG message
+2026-07-14 11:34:03,976 INFO: 127.0.0.1 - - [14/Jul/2026 11:34:03] "GET /status HTTP/1.1" 200 -
+2026-07-14 11:34:04,083 INFO: 127.0.0.1 - - [14/Jul/2026 11:34:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 11:35:22,679 INFO: 127.0.0.1 - - [14/Jul/2026 11:35:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 11:54:10,136 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 11:54:10,136 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 11:54:16,472 INFO: Metrics request successfull
+2026-07-14 11:54:16,473 INFO: 127.0.0.1 - - [14/Jul/2026 11:54:16] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 11:54:16,545 INFO: 127.0.0.1 - - [14/Jul/2026 11:54:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 11:54:22,876 INFO: Status request successfull
+2026-07-14 11:54:22,877 DEBUG: DEBUG message
+2026-07-14 11:54:22,878 INFO: 127.0.0.1 - - [14/Jul/2026 11:54:22] "GET /status HTTP/1.1" 200 -
+2026-07-14 11:54:22,979 INFO: 127.0.0.1 - - [14/Jul/2026 11:54:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 12:23:28,657 INFO: Metrics request successfull
+2026-07-14 12:23:28,657 INFO: 127.0.0.1 - - [14/Jul/2026 12:23:28] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 12:23:28,739 INFO: 127.0.0.1 - - [14/Jul/2026 12:23:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 12:23:35,847 INFO: Metrics request successfull
+2026-07-14 12:23:35,848 INFO: 127.0.0.1 - - [14/Jul/2026 12:23:35] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 12:23:35,950 INFO: 127.0.0.1 - - [14/Jul/2026 12:23:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 12:23:53,701 INFO: Metrics request successfull
+2026-07-14 12:23:53,702 INFO: 127.0.0.1 - - [14/Jul/2026 12:23:53] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 12:23:53,828 INFO: 127.0.0.1 - - [14/Jul/2026 12:23:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 12:24:08,665 INFO: Metrics request successfull
+2026-07-14 12:24:08,675 INFO: 127.0.0.1 - - [14/Jul/2026 12:24:08] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 12:24:08,779 INFO: 127.0.0.1 - - [14/Jul/2026 12:24:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 12:42:22,186 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 12:42:22,186 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 12:42:48,522 INFO: Metrics request successfull
+2026-07-14 12:42:48,525 INFO: 127.0.0.1 - - [14/Jul/2026 12:42:48] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 12:42:48,632 INFO: 127.0.0.1 - - [14/Jul/2026 12:42:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 12:43:06,000 INFO: Status request successfull
+2026-07-14 12:43:06,000 DEBUG: DEBUG message
+2026-07-14 12:43:06,001 INFO: 127.0.0.1 - - [14/Jul/2026 12:43:06] "GET /status HTTP/1.1" 200 -
+2026-07-14 12:43:06,109 INFO: 127.0.0.1 - - [14/Jul/2026 12:43:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 14:13:07,901 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:13:07,902 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:14:34,873 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:14:34,873 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:14:56,197 INFO: Status request successfull
+2026-07-14 14:14:56,197 DEBUG: DEBUG message
+2026-07-14 14:14:56,198 INFO: 127.0.0.1 - - [14/Jul/2026 14:14:56] "GET /status HTTP/1.1" 200 -
+2026-07-14 14:14:56,301 INFO: 127.0.0.1 - - [14/Jul/2026 14:14:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 14:15:00,873 INFO: Status request successfull
+2026-07-14 14:15:00,874 DEBUG: DEBUG message
+2026-07-14 14:15:00,874 INFO: 127.0.0.1 - - [14/Jul/2026 14:15:00] "GET /status HTTP/1.1" 200 -
+2026-07-14 14:15:00,935 INFO: 127.0.0.1 - - [14/Jul/2026 14:15:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 14:16:09,800 INFO: 127.0.0.1 - - [14/Jul/2026 14:16:09] "GET / HTTP/1.1" 200 -
+2026-07-14 14:16:09,960 INFO: 127.0.0.1 - - [14/Jul/2026 14:16:09] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-14 14:16:37,373 INFO: Metrics request successfull
+2026-07-14 14:16:37,373 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug(title, content)
+                     ^^^^^
+NameError: name 'title' is not defined. Did you mean: 'tuple'?
+2026-07-14 14:16:37,380 INFO: 127.0.0.1 - - [14/Jul/2026 14:16:37] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:16:46,564 INFO: 127.0.0.1 - - [14/Jul/2026 14:16:46] "GET / HTTP/1.1" 200 -
+2026-07-14 14:16:46,679 INFO: 127.0.0.1 - - [14/Jul/2026 14:16:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-14 14:16:53,942 INFO: 127.0.0.1 - - [14/Jul/2026 14:16:53] "GET /about HTTP/1.1" 200 -
+2026-07-14 14:16:54,010 INFO: 127.0.0.1 - - [14/Jul/2026 14:16:54] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-14 14:17:02,448 INFO: Metrics request successfull
+2026-07-14 14:17:02,449 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug(title, content)
+                     ^^^^^
+NameError: name 'title' is not defined. Did you mean: 'tuple'?
+2026-07-14 14:17:02,463 INFO: 127.0.0.1 - - [14/Jul/2026 14:17:02] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:17:02,919 INFO: Metrics request successfull
+2026-07-14 14:17:02,924 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug(title, content)
+                     ^^^^^
+NameError: name 'title' is not defined. Did you mean: 'tuple'?
+2026-07-14 14:17:02,936 INFO: 127.0.0.1 - - [14/Jul/2026 14:17:02] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:19:29,145 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:19:29,145 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:19:49,540 INFO: Metrics request successfull
+2026-07-14 14:19:49,542 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Logger.debug() missing 1 required positional argument: 'msg'
+2026-07-14 14:19:49,548 INFO: 127.0.0.1 - - [14/Jul/2026 14:19:49] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:19:57,928 INFO: Metrics request successfull
+2026-07-14 14:19:57,929 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Logger.debug() missing 1 required positional argument: 'msg'
+2026-07-14 14:19:57,932 INFO: 127.0.0.1 - - [14/Jul/2026 14:19:57] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:24:48,661 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:24:48,661 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:25:31,308 INFO: Metrics request successfull
+2026-07-14 14:25:31,308 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Logger.debug() missing 1 required positional argument: 'msg'
+2026-07-14 14:25:31,312 INFO: 127.0.0.1 - - [14/Jul/2026 14:25:31] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:34:46,697 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:34:46,697 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:34:50,083 INFO: Metrics request successfull
+2026-07-14 14:34:50,092 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Logger.debug() missing 1 required positional argument: 'msg'
+2026-07-14 14:34:50,099 INFO: 127.0.0.1 - - [14/Jul/2026 14:34:50] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:35:42,384 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:35:42,384 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:35:45,826 INFO: Metrics request successfull
+2026-07-14 14:35:45,828 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Logger.debug() missing 1 required positional argument: 'msg'
+2026-07-14 14:35:45,834 INFO: 127.0.0.1 - - [14/Jul/2026 14:35:45] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:37:36,592 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:37:36,592 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:37:40,438 INFO: Metrics request successfull
+2026-07-14 14:37:40,438 ERROR: Exception on /metrics [GET]
+Traceback (most recent call last):
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Jeremy\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Jeremy\nd064_course_1\project\techtrends\app.py", line 86, in metrics
+    app.logger.debug()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Logger.debug() missing 1 required positional argument: 'msg'
+2026-07-14 14:37:40,444 INFO: 127.0.0.1 - - [14/Jul/2026 14:37:40] "[35m[1mGET /metrics HTTP/1.1[0m" 500 -
+2026-07-14 14:39:16,706 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 14:39:16,706 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 14:39:18,727 INFO: Metrics request successfull
+2026-07-14 14:39:18,728 INFO: 127.0.0.1 - - [14/Jul/2026 14:39:18] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 14:39:18,841 INFO: 127.0.0.1 - - [14/Jul/2026 14:39:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 14:40:45,335 INFO: Status request successfull
+2026-07-14 14:40:45,338 DEBUG: DEBUG message
+2026-07-14 14:40:45,340 INFO: 127.0.0.1 - - [14/Jul/2026 14:40:45] "GET /status HTTP/1.1" 200 -
+2026-07-14 14:40:45,458 INFO: 127.0.0.1 - - [14/Jul/2026 14:40:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:19:01,619 INFO: Status request successfull
+2026-07-14 16:19:01,623 DEBUG: DEBUG message
+2026-07-14 16:19:01,643 INFO: 127.0.0.1 - - [14/Jul/2026 16:19:01] "GET /status HTTP/1.1" 200 -
+2026-07-14 16:19:01,781 INFO: 127.0.0.1 - - [14/Jul/2026 16:19:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:19:09,901 INFO: Metrics request successfull
+2026-07-14 16:19:09,902 INFO: 127.0.0.1 - - [14/Jul/2026 16:19:09] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 16:19:09,999 INFO: 127.0.0.1 - - [14/Jul/2026 16:19:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:21:49,926 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 16:21:49,926 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 16:21:59,596 INFO: Metrics request successfull
+2026-07-14 16:21:59,646 INFO: 127.0.0.1 - - [14/Jul/2026 16:21:59] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 16:21:59,891 INFO: 127.0.0.1 - - [14/Jul/2026 16:21:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:22:00,747 INFO: Metrics request successfull
+2026-07-14 16:22:00,748 INFO: 127.0.0.1 - - [14/Jul/2026 16:22:00] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 16:22:00,849 INFO: 127.0.0.1 - - [14/Jul/2026 16:22:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:22:06,211 INFO: Status request successfull
+2026-07-14 16:22:06,212 INFO: 127.0.0.1 - - [14/Jul/2026 16:22:06] "GET /status HTTP/1.1" 200 -
+2026-07-14 16:22:06,313 INFO: 127.0.0.1 - - [14/Jul/2026 16:22:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:22:08,828 INFO: Status request successfull
+2026-07-14 16:22:08,829 INFO: 127.0.0.1 - - [14/Jul/2026 16:22:08] "GET /status HTTP/1.1" 200 -
+2026-07-14 16:22:08,894 INFO: 127.0.0.1 - - [14/Jul/2026 16:22:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:28:18,677 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 16:28:18,678 INFO: [33mPress CTRL+C to quit[0m
+2026-07-14 16:28:28,915 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:28] "GET / HTTP/1.1" 200 -
+2026-07-14 16:28:29,133 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:29] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-14 16:28:32,019 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:32] "GET /3 HTTP/1.1" 200 -
+2026-07-14 16:28:32,094 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:32] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-14 16:28:40,012 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:40] "GET / HTTP/1.1" 200 -
+2026-07-14 16:28:40,105 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:40] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-14 16:28:42,092 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:42] "GET /2 HTTP/1.1" 200 -
+2026-07-14 16:28:42,169 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:42] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-14 16:28:48,730 INFO: Accessed metrics page
+2026-07-14 16:28:48,731 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:48] "GET /metrics HTTP/1.1" 200 -
+2026-07-14 16:28:48,867 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:28:57,014 INFO: Accessed status page
+2026-07-14 16:28:57,015 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:57] "GET /status HTTP/1.1" 200 -
+2026-07-14 16:28:57,120 INFO: 127.0.0.1 - - [14/Jul/2026 16:28:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-14 16:34:48,095 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-14 16:34:48,095 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 14:49:21,329 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 14:49:21,329 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 15:00:51,250 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 15:00:51,252 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 15:02:43,282 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 15:02:43,283 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 15:14:48,551 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 15:14:48,551 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 16:07:20,352 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 16:07:20,352 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 16:07:37,178 INFO: Accessed healthz page
+2026-07-15 16:07:37,180 INFO: 127.0.0.1 - - [15/Jul/2026 16:07:37] "GET /healthz HTTP/1.1" 200 -
+2026-07-15 16:07:37,331 INFO: 127.0.0.1 - - [15/Jul/2026 16:07:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:09:47,613 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 16:09:47,614 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 16:09:51,641 INFO: Accessed healthz page
+2026-07-15 16:09:51,641 INFO: 127.0.0.1 - - [15/Jul/2026 16:09:51] "GET /healthz HTTP/1.1" 200 -
+2026-07-15 16:09:51,730 INFO: 127.0.0.1 - - [15/Jul/2026 16:09:51] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:09:58,176 INFO: 127.0.0.1 - - [15/Jul/2026 16:09:58] "[33mGET /status HTTP/1.1[0m" 404 -
+2026-07-15 16:10:11,114 INFO: Accessed metrics page
+2026-07-15 16:10:11,117 INFO: 127.0.0.1 - - [15/Jul/2026 16:10:11] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:10:11,239 INFO: 127.0.0.1 - - [15/Jul/2026 16:10:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:25:11,725 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 16:25:11,725 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 16:25:20,174 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:20] "GET / HTTP/1.1" 200 -
+2026-07-15 16:25:20,472 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:20] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:25:21,541 INFO: Article "KubeCon + CloudNativeCon 2021" (ID: 2) was retrieved!
+2026-07-15 16:25:21,590 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:21] "GET /2 HTTP/1.1" 200 -
+2026-07-15 16:25:21,696 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:21] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:25:24,196 INFO: Article "CNCF Cloud Native Interactive Landscape" (ID: 4) was retrieved!
+2026-07-15 16:25:24,196 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:24] "GET /4 HTTP/1.1" 200 -
+2026-07-15 16:25:24,315 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:24] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:25:26,695 INFO: Article "2020 CNCF Annual Report" (ID: 1) was retrieved!
+2026-07-15 16:25:26,696 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:26] "GET /1 HTTP/1.1" 200 -
+2026-07-15 16:25:26,780 INFO: 127.0.0.1 - - [15/Jul/2026 16:25:26] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:34:13,171 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 16:34:13,172 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 16:34:28,714 INFO: Accessed metrics page
+2026-07-15 16:34:28,717 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:28] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:34:29,246 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:34:31,611 INFO: Accessed metrics page
+2026-07-15 16:34:31,613 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:31] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:34:31,690 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:34:32,476 INFO: Accessed metrics page
+2026-07-15 16:34:32,483 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:32] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:34:32,553 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:34:33,744 INFO: Accessed metrics page
+2026-07-15 16:34:33,744 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:33] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:34:33,822 INFO: 127.0.0.1 - - [15/Jul/2026 16:34:33] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:35:11,557 INFO: Accessed metrics page
+2026-07-15 16:35:11,561 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:11] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:35:11,929 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:35:17,747 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:17] "GET / HTTP/1.1" 200 -
+2026-07-15 16:35:18,085 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:18] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:35:19,124 INFO: Article "KubeCon + CloudNativeCon 2021" (ID: 2) was retrieved!
+2026-07-15 16:35:19,134 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:19] "GET /2 HTTP/1.1" 200 -
+2026-07-15 16:35:19,253 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:19] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:35:21,725 INFO: Article "CNCF Cloud Native Interactive Landscape" (ID: 4) was retrieved!
+2026-07-15 16:35:21,728 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:21] "GET /4 HTTP/1.1" 200 -
+2026-07-15 16:35:21,953 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:21] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:35:24,063 INFO: Article "2020 CNCF Annual Report" (ID: 1) was retrieved!
+2026-07-15 16:35:24,064 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:24] "GET /1 HTTP/1.1" 200 -
+2026-07-15 16:35:24,225 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:24] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:35:26,418 INFO: Article "Kubernetes v1.20 Release Notes" (ID: 3) was retrieved!
+2026-07-15 16:35:26,419 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:26] "GET /3 HTTP/1.1" 200 -
+2026-07-15 16:35:26,533 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:26] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:35:59,791 INFO: Accessed healthz page
+2026-07-15 16:35:59,792 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:59] "GET /healthz HTTP/1.1" 200 -
+2026-07-15 16:35:59,914 INFO: 127.0.0.1 - - [15/Jul/2026 16:35:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:36:05,634 INFO: Accessed metrics page
+2026-07-15 16:36:05,644 INFO: 127.0.0.1 - - [15/Jul/2026 16:36:05] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:36:05,825 INFO: 127.0.0.1 - - [15/Jul/2026 16:36:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:08,711 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 16:39:08,711 INFO: [33mPress CTRL+C to quit[0m
+2026-07-15 16:39:12,279 INFO: Accessed metrics page
+2026-07-15 16:39:12,282 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:12] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:39:12,372 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:13,986 INFO: Accessed metrics page
+2026-07-15 16:39:13,987 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:13] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:39:14,070 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:14,855 INFO: Accessed metrics page
+2026-07-15 16:39:14,856 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:14] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:39:14,927 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:16,234 INFO: Accessed metrics page
+2026-07-15 16:39:16,235 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:16] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:39:16,304 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:17,417 INFO: Accessed metrics page
+2026-07-15 16:39:17,420 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:17] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:39:17,488 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:18,554 INFO: Accessed metrics page
+2026-07-15 16:39:18,554 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:18] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:39:18,653 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:19,624 INFO: Accessed metrics page
+2026-07-15 16:39:19,626 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:19] "GET /metrics HTTP/1.1" 200 -
+2026-07-15 16:39:19,722 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:39:30,306 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:30] "GET /about HTTP/1.1" 200 -
+2026-07-15 16:39:30,551 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:32,015 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:32] "GET / HTTP/1.1" 200 -
+2026-07-15 16:39:32,114 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:32] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:32,881 INFO: Article "KubeCon + CloudNativeCon 2021" (ID: 2) was retrieved!
+2026-07-15 16:39:32,889 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:32] "GET /2 HTTP/1.1" 200 -
+2026-07-15 16:39:32,983 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:32] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:34,453 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:34] "GET / HTTP/1.1" 200 -
+2026-07-15 16:39:34,531 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:34] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:35,252 INFO: Article "2020 CNCF Annual Report" (ID: 1) was retrieved!
+2026-07-15 16:39:35,253 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:35] "GET /1 HTTP/1.1" 200 -
+2026-07-15 16:39:35,401 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:35] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:36,204 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:36] "GET / HTTP/1.1" 200 -
+2026-07-15 16:39:36,392 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:36] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:37,071 INFO: Article "CNCF Cloud Native Interactive Landscape" (ID: 4) was retrieved!
+2026-07-15 16:39:37,082 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:37] "GET /4 HTTP/1.1" 200 -
+2026-07-15 16:39:37,268 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:37] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:39,284 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:39] "GET / HTTP/1.1" 200 -
+2026-07-15 16:39:39,420 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:39] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2026-07-15 16:39:50,583 INFO: Accessed healthz page
+2026-07-15 16:39:50,585 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:50] "GET /healthz HTTP/1.1" 200 -
+2026-07-15 16:39:50,711 INFO: 127.0.0.1 - - [15/Jul/2026 16:39:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-15 16:43:43,138 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:3111
+ * Running on http://10.209.180.131:3111
+2026-07-15 16:43:43,138 INFO: [33mPress CTRL+C to quit[0m

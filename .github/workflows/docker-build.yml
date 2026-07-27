@@ -1,0 +1,53 @@
+name: "TechTrends - CI/CD with ArgoCD"
+
+on:
+  push:
+    branches:
+      - main
+      - staging
+
+jobs:
+  build-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }} # Needed to push changes back to git
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Build and push Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: Dockerfile
+          push: true
+          # Tag with both 'latest' and the unique short Git SHA
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/techtrends:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/techtrends:${{ github.sha }}
+
+      # Automatically update the image tag in Helm values depending on the branch
+      - name: Update Helm Values Image Tag
+        run: |
+          TARGET_FILE="techtrends-chart/values-staging.yaml"
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            TARGET_FILE="techtrends-chart/values-prod.yaml"
+          fi
+          
+          # Use sed to add or update the exact image tag in the specific environment file
+          # This ensures ArgoCD detects a declarative change in git
+          sed -i "s/tag:.*/tag: \"${{ github.sha }}\"/g" $TARGET_FILE
+
+      - name: Commit and Push Manifest Changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@://github.com"
+          git add techtrends-chart/values-*.yaml
+          git commit -m "chore: update image tag to ${{ github.sha }} [skip ci]"
+          git push

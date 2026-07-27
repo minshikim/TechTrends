@@ -1,0 +1,11 @@
+## Docker commands used to build the application 
+# TODO: docker build -t techtrends -f C:\Users\Jeremy\nd064_course_1\project\techtrends\Dockerfile .
+
+## Docker commands used to run the application
+# TODO: docker run -p 7111:3111 techtrends
+
+## Docker commands used to get the application logs
+# TODO: docker logs d94503ac0007d2d91a34a15d3492c7f7b75c9303deb28cbe826f4e527b7494fb
+
+## Logs from the container running the TechTrends application
+# TODO: http://127.0.0.1:7111/healthz & http://127.0.0.1:7111/metrics
